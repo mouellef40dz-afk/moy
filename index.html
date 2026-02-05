@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>حساب معدل السداسي الخامس</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>حساب المعدل الجامعي – السداسي الخامس</h1>
+    
+    <form id="gradesForm">
+
+      <div class="subject">
+        <h3>Compilation (Coef 2)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (33%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="comp_cc">
+          <label>الامتحان (67%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="comp_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="comp_avg">—</span></div>
+      </div>
+
+      <div class="subject">
+        <h3>Recherche Opérationnelle (Coef 2)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (33%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="ro_cc">
+          <label>الامتحان (67%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="ro_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="ro_avg">—</span></div>
+      </div>
+
+      <div class="subject">
+        <h3>Génie Logiciel 2 (Coef 2)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (33%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="gl_cc">
+          <label>الامتحان (67%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="gl_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="gl_avg">—</span></div>
+      </div>
+
+      <div class="subject">
+        <h3>Réseaux IP (Coef 3)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="net_cc">
+          <label>الامتحان (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="net_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="net_avg">—</span></div>
+      </div>
+
+      <div class="subject">
+        <h3>Systèmes d'Exploitation 2 (Coef 3)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="os_cc">
+          <label>الامتحان (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="os_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="os_avg">—</span></div>
+      </div>
+
+      <div class="subject">
+        <h3>Introduction à l'Administration de bases de données (Coef 2)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="db_cc">
+          <label>الامتحان (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="db_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="db_avg">—</span></div>
+      </div>
+
+      <div class="subject">
+        <h3>Systèmes Intelligents (Coef 2)</h3>
+        <div class="inputs">
+          <label>المراقبة المستمرة (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="si_cc">
+          <label>الامتحان (50%):</label>
+          <input type="number" step="0.01" min="0" max="20" id="si_ex">
+        </div>
+        <div class="result">معدل المادة: <span id="si_avg">—</span></div>
+      </div>
+
+      <button type="button" onclick="calculate()">احسب المعدل العام</button>
+
+    </form>
+
+    <div class="final-result" id="finalResult">
+      المعدل العام: <span>—</span> / 20
+    </div>
+
+    
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
